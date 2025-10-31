@@ -1,0 +1,7 @@
+{
+  "_meta": {
+    "schema_version": 1,
+    "note": "Empty public template. Set GUN_CODES_PATH to an operator-maintained JSON file."
+  },
+  "weapons": []
+}
