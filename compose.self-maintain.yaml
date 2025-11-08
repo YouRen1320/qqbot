@@ -1,0 +1,7 @@
+# Experimental override. Read SECURITY.md before use.
+services:
+  bot:
+    read_only: false
+    volumes:
+      - ./data:/app/data
+      - ./src:/app/src
