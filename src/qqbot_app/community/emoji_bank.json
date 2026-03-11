@@ -1,0 +1,515 @@
+{
+  "bank_version": "2026.10-1",
+  "questions": [
+    {
+      "id": "e-001",
+      "category": "emoji",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "⚡🗡️🌀\n结合提示（常与『无想』并列的雷霆一击），猜猜 TA 是谁？",
+      "options": [
+        "神里绫华",
+        "雷电将军",
+        "宵宫",
+        "久岐忍"
+      ],
+      "answer": "B",
+      "explanation": "无想的一刀是雷电将军的标志性斩击。",
+      "source_url": "https://bgm.tv/character/98862",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "e-002",
+      "category": "emoji",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "💥🎒🧨\n结合提示（自带蹦蹦炸弹的火花骑士），猜猜 TA 是谁？",
+      "options": [
+        "可莉",
+        "迪奥娜",
+        "烟绯",
+        "辛焱"
+      ],
+      "answer": "A",
+      "explanation": "可莉是西风骑士团火花骑士，禁闭室常客。",
+      "source_url": "https://bgm.tv/character/85766",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "e-003",
+      "category": "emoji",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "💰📜🏛️\n结合提示（往生堂客卿，契约的代名词），猜猜 TA 是谁？",
+      "options": [
+        "钟离",
+        "凝光",
+        "行秋",
+        "重云"
+      ],
+      "answer": "A",
+      "explanation": "钟离即岩王帝君，摩拉与契约都与他绑定。",
+      "source_url": "https://bgm.tv/character/86292",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "e-004",
+      "category": "emoji",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "❄️💃🦢\n结合提示（白鹭公主的冰华舞步），猜猜 TA 是谁？",
+      "options": [
+        "神里绫华",
+        "优菈",
+        "甘雨",
+        "申鹤"
+      ],
+      "answer": "A",
+      "explanation": "神里绫华雅号白鹭公主，冰元素剑术优雅。",
+      "source_url": "https://bgm.tv/character/86294",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "e-005",
+      "category": "emoji",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "🎤🌿🥕\n结合提示（葱色双马尾的世界级歌姬），猜猜 TA 是谁？",
+      "options": [
+        "初音未来",
+        "洛天依",
+        "镜音铃",
+        "巡音流歌"
+      ],
+      "answer": "A",
+      "explanation": "初音未来以大葱为标志性道具的虚拟歌姬。",
+      "source_url": "https://bgm.tv/character/10452",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "e-006",
+      "category": "emoji",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "🎶🍃🍺\n结合提示（吟游诗人，自由之国的风神），猜猜 TA 是谁？",
+      "options": [
+        "温迪",
+        "芬德尼尔",
+        "莱艮芬德",
+        "法尔伽"
+      ],
+      "answer": "A",
+      "explanation": "温迪即风神巴巴托斯，最爱苹果酒与诗歌。",
+      "source_url": "https://bgm.tv/character/85767",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "e-007",
+      "category": "emoji",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "👻🦋🎗️\n结合提示（往生堂堂主的冥蝶与送客），猜猜 TA 是谁？",
+      "options": [
+        "胡桃",
+        "凝光",
+        "云堇",
+        "夜兰"
+      ],
+      "answer": "A",
+      "explanation": "胡桃是往生堂第七十七代堂主，蝴蝶是她的标志。",
+      "source_url": "https://bgm.tv/character/91909",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "e-008",
+      "category": "emoji",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "🐐📋🌙\n结合提示（月海亭的麒麟秘书，加班从不迟到），猜猜 TA 是谁？",
+      "options": [
+        "甘雨",
+        "刻晴",
+        "夜兰",
+        "白术"
+      ],
+      "answer": "A",
+      "explanation": "甘雨是人与麒麟混血， millennia 级的资深秘书。",
+      "source_url": "https://bgm.tv/character/86312",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "e-009",
+      "category": "emoji",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "💧🐋⚔️\n结合提示（与巨鲸共舞的愚人众执行官），猜猜 TA 是谁？",
+      "options": [
+        "达达利亚",
+        "博士",
+        "散兵",
+        "女士"
+      ],
+      "answer": "A",
+      "explanation": "达达利亚代号『公子』，召唤巨鲸的水之战士。",
+      "source_url": "https://bgm.tv/character/86308",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "e-010",
+      "category": "emoji",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "🐈🍶🌙\n结合提示（猫耳调酒师，酒量却意外地差），猜猜 TA 是谁？",
+      "options": [
+        "迪奥娜",
+        "心海",
+        "香菱",
+        "七七"
+      ],
+      "answer": "A",
+      "explanation": "迪奥娜是猫耳调酒师，坚信自己是特调高手。",
+      "source_url": "https://bgm.tv/character/86310",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "e-011",
+      "category": "emoji",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "🪙⚡🎯\n结合提示（以硬币为弹药的超电磁炮），猜猜 TA 是谁？",
+      "options": [
+        "御坂美琴",
+        "白井黑子",
+        "食蜂操祈",
+        "初春饰利"
+      ],
+      "answer": "A",
+      "explanation": "御坂美琴把游戏币射出主炮级威力。",
+      "source_url": "https://bgm.tv/character/3575",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "e-012",
+      "category": "emoji",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "🌀📍👋\n结合提示（空间移动的风纪委员，美琴头号粉丝），猜猜 TA 是谁？",
+      "options": [
+        "白井黑子",
+        "初春饰利",
+        "佐天泪子",
+        "食蜂操祈"
+      ],
+      "answer": "A",
+      "explanation": "白井黑子的空间移动是学园都市 Level 4。",
+      "source_url": "https://bgm.tv/character/3576",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "e-013",
+      "category": "emoji",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "🔎🎀🧠\n结合提示（『真相只有一个！』的小小侦探），猜猜 TA 是谁？",
+      "options": [
+        "江户川柯南",
+        "毛利兰",
+        "灰原哀",
+        "怪盗基德"
+      ],
+      "answer": "A",
+      "explanation": "江户川柯南的蝴蝶结变声器与领结都很出名。",
+      "source_url": "https://bgm.tv/character/3453",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "e-014",
+      "category": "emoji",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "🎩🕊️💎\n结合提示（月下的魔术师，作案前必发预告函），猜猜 TA 是谁？",
+      "options": [
+        "怪盗基德",
+        "工藤新一",
+        "白马探",
+        "中森银三"
+      ],
+      "answer": "A",
+      "explanation": "怪盗基德以预告函与魔术手法闻名。",
+      "source_url": "https://bgm.tv/character/7095",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "e-015",
+      "category": "emoji",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "🍥🍜🦊\n结合提示（吊车尾逆袭的火影候选，最爱一乐拉面），猜猜 TA 是谁？",
+      "options": [
+        "漩涡鸣人",
+        "宇智波佐助",
+        "我爱罗",
+        "奈良鹿丸"
+      ],
+      "answer": "A",
+      "explanation": "鸣人的最爱是一乐拉面，梦想是成为火影。",
+      "source_url": "https://bgm.tv/character/2162",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "e-016",
+      "category": "emoji",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "🐍⚡lonely\n结合提示（家族复仇路上的独行者），猜猜 TA 是谁？",
+      "options": [
+        "宇智波佐助",
+        "宇智波鼬",
+        "旗木卡卡西",
+        "春野樱"
+      ],
+      "answer": "A",
+      "explanation": "佐助背负家族复仇，千鸟是他的名片。",
+      "source_url": "https://bgm.tv/character/6500",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "e-017",
+      "category": "emoji",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "🐕📖😴\n结合提示（迟到却可靠，爱读亲热天堂的老师），猜猜 TA 是谁？",
+      "options": [
+        "旗木卡卡西",
+        "迈特凯",
+        "纲手",
+        "自来也"
+      ],
+      "answer": "A",
+      "explanation": "卡卡西总在人生道路上迷路，还热爱亲热天堂。",
+      "source_url": "https://bgm.tv/character/6536",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "e-018",
+      "category": "emoji",
+      "difficulty": 3,
+      "spoiler": false,
+      "question": "🐦‍⬛🌙🔍\n结合提示（月下的乌鸦与写轮眼的天才），猜猜 TA 是谁？",
+      "options": [
+        "宇智波鼬",
+        "宇智波佐助",
+        "大蛇丸",
+        "干柿鬼鲛"
+      ],
+      "answer": "A",
+      "explanation": "鼬的乌鸦幻术与月读是火影名场面。",
+      "source_url": "https://bgm.tv/character/6911",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "e-019",
+      "category": "emoji",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "🍡👓🎸? 😤\n结合提示（甜食成瘾的银发天然卷武士），猜猜 TA 是谁？",
+      "options": [
+        "坂田银时",
+        "冲田总悟",
+        "土方十四郎",
+        "桂小太郎"
+      ],
+      "answer": "A",
+      "explanation": "银时嗜甜如命，洞爷湖木刀不离手。",
+      "source_url": "https://bgm.tv/character/85",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "e-020",
+      "category": "emoji",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "👒🏴‍☠️🍖\n结合提示（草帽与肉的约定，海贼王之路），猜猜 TA 是谁？",
+      "options": [
+        "蒙奇·D·路飞",
+        "罗罗诺亚·索隆",
+        "山治",
+        "艾斯"
+      ],
+      "answer": "A",
+      "explanation": "路飞的草帽是与香克斯的约定。",
+      "source_url": "https://bgm.tv/character/2358",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "e-021",
+      "category": "emoji",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "🗡️🗡️🗡️\n结合提示（三把刀都要用的三刀流剑豪），猜猜 TA 是谁？",
+      "options": [
+        "罗罗诺亚·索隆",
+        "山治",
+        "锦卫门",
+        "米霍克"
+      ],
+      "answer": "A",
+      "explanation": "索隆战斗时将一把刀咬在口中，双手各持一把。",
+      "source_url": "https://bgm.tv/character/2359",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "e-022",
+      "category": "emoji",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "💧🗡️📦\n结合提示（背着妹妹的斩鬼长男，水之呼吸），猜猜 TA 是谁？",
+      "options": [
+        "灶门炭治郎",
+        "我妻善逸",
+        "富冈义勇",
+        "嘴平伊之助"
+      ],
+      "answer": "A",
+      "explanation": "炭治郎背负变成鬼的妹妹祢豆子斩鬼。",
+      "source_url": "https://bgm.tv/character/57305",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "e-023",
+      "category": "emoji",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "⚡😴⚡\n结合提示（睡得越沉越强的雷之呼吸传人），猜猜 TA 是谁？",
+      "options": [
+        "我妻善逸",
+        "时透无一郎",
+        "嘴平伊之助",
+        "村田"
+      ],
+      "answer": "A",
+      "explanation": "善逸只有在睡梦中才能发挥雷之呼吸的真正实力。",
+      "source_url": "https://bgm.tv/character/57307",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "e-024",
+      "category": "emoji",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "🎋👧🧋\n结合提示（口含竹筒、日夜待在木箱里的妹妹），猜猜 TA 是谁？",
+      "options": [
+        "灶门祢豆子",
+        "珠世",
+        "堕姬",
+        "蜘蛛鬼"
+      ],
+      "answer": "A",
+      "explanation": "祢豆子口中含竹筒，白天躲进木箱。",
+      "source_url": "https://bgm.tv/character/57306",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "e-025",
+      "category": "emoji",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "☕🐰🤏\n结合提示（Rabbit House 里小小只的毒舌前辈），猜猜 TA 是谁？",
+      "options": [
+        "香风智乃",
+        "保登心爱",
+        "天天座理世",
+        "宇治松千夜"
+      ],
+      "answer": "A",
+      "explanation": "香风智乃是咖啡店小小只的前辈，拉花在进步。",
+      "source_url": "https://bgm.tv/character/23648",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "e-026",
+      "category": "emoji",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "💥🎩🔮\n结合提示（红魔族的爆裂魔法狂热者），猜猜 TA 是谁？",
+      "options": [
+        "惠惠",
+        "悠悠",
+        "芸芸",
+        "塞茜莉娅"
+      ],
+      "answer": "A",
+      "explanation": "惠惠每日一发 Explosion，魔力空了就倒下。",
+      "source_url": "https://bgm.tv/character/35681",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "e-027",
+      "category": "emoji",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "💧🌟🐔? 🌠\n结合提示（自称女神的蓝发家伙，净化是真靠谱），猜猜 TA 是谁？",
+      "options": [
+        "阿克娅",
+        "达克妮丝",
+        "维丝",
+        "爱丽丝"
+      ],
+      "answer": "A",
+      "explanation": "阿库娅是引渡亡者的水之女神，哭起来也很专业。",
+      "source_url": "https://bgm.tv/character/35678",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "e-028",
+      "category": "emoji",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "🩸🐮🐈\n结合提示（自称天才的混血恶魔，爱猫如命），猜猜 TA 是谁？",
+      "options": [
+        "帕瓦",
+        "玛奇玛",
+        "蕾塞",
+        "早川秋"
+      ],
+      "answer": "A",
+      "explanation": "帕瓦是血之恶魔，养猫时是全世界最温柔的人。",
+      "source_url": "https://bgm.tv/character/71339",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "e-029",
+      "category": "emoji",
+      "difficulty": 3,
+      "spoiler": false,
+      "question": "🐕🔗🚬\n结合提示（支配的恶魔，牵着很多条『狗』的上司），猜猜 TA 是谁？",
+      "options": [
+        "玛奇玛",
+        "帕瓦",
+        "蕾塞",
+        "小夜"
+      ],
+      "answer": "A",
+      "explanation": "玛奇玛是支配的恶魔，把人都当作她的狗。",
+      "source_url": "https://bgm.tv/character/71337",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "e-030",
+      "category": "emoji",
+      "difficulty": 3,
+      "spoiler": false,
+      "question": "🕶️🌀♾️\n结合提示（摘下眼罩就『无量空处』的最强咒术师），猜猜 TA 是谁？",
+      "options": [
+        "五条悟",
+        "夏油杰",
+        "虎杖悠仁",
+        "乙骨忧太"
+      ],
+      "answer": "A",
+      "explanation": "五条悟的无量空处是最强领域展开。",
+      "source_url": "https://bgm.tv/character/74243",
+      "version_note": "长期有效"
+    }
+  ]
+}

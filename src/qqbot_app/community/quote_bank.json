@@ -1,0 +1,635 @@
+{
+  "bank_version": "2026.10-2",
+  "questions": [
+    {
+      "id": "q-001",
+      "options": [
+        "温迪",
+        "钟离",
+        "雷电影",
+        "纳西妲"
+      ],
+      "answer": "A",
+      "explanation": "这是蒙德吟游诗人温迪的口头祝福，他正是风神巴巴托斯。",
+      "source_page": "温迪",
+      "source_keywords": [
+        "愿风神护佑"
+      ],
+      "source_url": "https://zh.wikipedia.org/wiki/%E6%B8%A9%E8%BF%AA",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "「愿风神护佑你。」这句送别祝语出自哪位角色？",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "q-002",
+      "options": [
+        "钟离",
+        "迪卢克",
+        "凯亚",
+        "达达利亚"
+      ],
+      "answer": "A",
+      "explanation": "天动万象是岩王帝君钟离的元素爆发。",
+      "source_page": "钟离",
+      "source_keywords": [
+        "天动万象"
+      ],
+      "source_url": "https://zh.wikipedia.org/wiki/%E9%92%9F%E7%A6%BB",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "「天动万象。」施展这一岩系大招的角色是？",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "q-003",
+      "options": [
+        "江户川柯南",
+        "工藤新一之父",
+        "毛利小五郎",
+        "怪盗基德"
+      ],
+      "answer": "A",
+      "explanation": "江户川柯南的经典口头禅：真相永远只有一个。",
+      "source_page": "江户川柯南",
+      "source_keywords": [
+        "真相"
+      ],
+      "source_url": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E6%88%B7%E5%B7%9D%E6%9F%AF%E5%8D%97",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "「真相只有一个！」这句名言出自哪位侦探？",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "q-004",
+      "options": [
+        "罗罗诺亚·索隆",
+        "蒙奇·D·路飞",
+        "山治",
+        "艾斯"
+      ],
+      "answer": "B",
+      "explanation": "这是草帽一伙船长路飞的梦想宣言。",
+      "source_page": "蒙奇·D·路飞",
+      "source_keywords": [
+        "海贼王"
+      ],
+      "source_url": "https://zh.wikipedia.org/wiki/%E8%92%99%E5%A5%87%C2%B7D%C2%B7%E8%B7%AF%E9%A3%9E",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "「我是要成为海贼王的男人！」出自？",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "q-005",
+      "options": [
+        "宇智波佐助",
+        "旗木卡卡西",
+        "漩涡鸣人",
+        "我爱罗"
+      ],
+      "answer": "C",
+      "explanation": "漩涡鸣人从小立志成为火影，让全村认可自己。",
+      "source_page": "漩涡鸣人",
+      "source_keywords": [
+        "火影"
+      ],
+      "source_url": "https://zh.wikipedia.org/wiki/%E6%BC%A9%E6%B6%A1%E9%B8%A3%E4%BA%BA",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "「我要成为火影！」的忍道宣言出自？",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "q-006",
+      "options": [
+        "虎杖悠仁",
+        "伏黑惠",
+        "五条悟",
+        "夏油杰"
+      ],
+      "answer": "C",
+      "explanation": "五条悟自认（也确实）是当代最强的咒术师。",
+      "source_page": "五条悟",
+      "source_keywords": [
+        "最强"
+      ],
+      "source_url": "https://zh.wikipedia.org/wiki/%E4%BA%94%E6%9D%A1%E6%82%9F",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "「我是最强的。」这句自信宣言常与哪位咒术师一起出现？",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "q-007",
+      "options": [
+        "我妻善逸",
+        "时透无一郎",
+        "富冈义勇",
+        "炼狱杏寿郎"
+      ],
+      "answer": "A",
+      "explanation": "雷之呼吸壹之型·霹雳一闪，是睡醒后完全体的善逸的杀手锏。",
+      "source_page": "我妻善逸",
+      "source_keywords": [
+        "霹雳一闪"
+      ],
+      "source_url": "https://zh.wikipedia.org/wiki/%E6%88%91%E5%A6%BB%E5%96%84%E9%80%B8",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "「霹雳一闪！」是哪位角色的招牌招式呼喊？",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "q-008",
+      "options": [
+        "白井黑子",
+        "御坂美琴",
+        "食蜂操祈",
+        "初春饰利"
+      ],
+      "answer": "B",
+      "explanation": "学园都市第三位御坂美琴，以硬币为弹药放出超电磁炮。",
+      "source_page": "御坂美琴",
+      "source_keywords": [
+        "超电磁炮"
+      ],
+      "source_url": "https://zh.wikipedia.org/wiki/%E5%BE%A1%E5%9D%82%E7%BE%8E%E7%90%B4",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "「超电磁炮」这一招牌能力属于谁？",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "q-009",
+      "options": [
+        "伊蕾娜",
+        "惠惠",
+        "露露卡",
+        "芙兰"
+      ],
+      "answer": "A",
+      "explanation": "魔女之旅的伊蕾娜常以『不愧是我』自夸，旅行穿搭也极其讲究。",
+      "source_page": "伊蕾娜",
+      "source_keywords": [
+        "不愧是我"
+      ],
+      "source_url": "https://zh.wikipedia.org/wiki/%E9%AD%94%E5%A5%B3%E4%B9%8B%E6%97%85",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "「不愧是我！」的自信台词出自哪位灰之魔女？",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "q-010",
+      "options": [
+        "金木研",
+        "神代利世",
+        "亚门钢太朗",
+        "月山习"
+      ],
+      "answer": "A",
+      "explanation": "独眼之王金木研在受刑中反复从1000减7以此保持清醒。",
+      "source_page": "金木研",
+      "source_keywords": [
+        "1000-7"
+      ],
+      "source_url": "https://zh.wikipedia.org/wiki/%E9%87%91%E6%9C%A8%E7%A0%94",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "「1000-7」的减法梗与哪位角色相关？",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "q-011",
+      "options": [
+        "惠惠",
+        "阿库娅",
+        "达克妮丝",
+        "悠悠"
+      ],
+      "answer": "A",
+      "explanation": "红魔族第一魔法师惠惠每日释放Explosion，魔力耗尽即倒地。",
+      "source_page": "惠惠",
+      "source_keywords": [
+        "Explosion"
+      ],
+      "source_url": "https://zh.wikipedia.org/wiki/%E4%B8%BA%E7%BE%8E%E5%A5%BD%E7%9A%84%E4%B8%96%E7%95%8C%E7%8C%AE%E4%B8%8A%E7%A5%9D%E7%A6%8F",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "「Explosion！」每日必放的爆裂魔法是？",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "q-012",
+      "options": [
+        "樱木花道",
+        "流川枫",
+        "三井寿",
+        "宫城良田"
+      ],
+      "answer": "A",
+      "explanation": "湘北的问题儿童樱木花道常自称天才，两万球特训也不是白练的。",
+      "source_page": "樱木花道",
+      "source_keywords": [
+        "天才"
+      ],
+      "source_url": "https://zh.wikipedia.org/wiki/%E6%A8%B1%E6%9C%A8%E8%8A%B1%E9%81%93",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "「我是天才！」的热血宣言出自哪位篮球选手？",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "q-013",
+      "options": [
+        "艾尔文·史密斯",
+        "艾伦·耶格尔",
+        "利威尔·阿克曼",
+        "阿尔敏·阿诺德"
+      ],
+      "answer": "A",
+      "explanation": "艾尔文·史密斯是调查兵团第十三任团长；题面限定了号召冲锋的团长。",
+      "source_page": "艾尔文·史密斯",
+      "source_keywords": [
+        "艾尔文·史密斯"
+      ],
+      "source_url": "https://zh.wikipedia.org/wiki/艾爾文·史密斯",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "「献出心脏！」在《进击的巨人》中率领调查兵团冲锋、号召士兵的团长是谁？",
+      "version_note": "题面中文译法与原作字幕可能不同；含招式、称呼或角色线索"
+    },
+    {
+      "id": "q-014",
+      "options": [
+        "卫宫士郎",
+        "言峰绮礼",
+        "远坂凛",
+        "吉尔伽美什"
+      ],
+      "answer": "A",
+      "explanation": "卫宫士郎继承养父遗志，立志成为守护所有人的正义的伙伴。",
+      "source_page": "卫宫士郎",
+      "source_keywords": [
+        "正义的伙伴"
+      ],
+      "source_url": "https://zh.wikipedia.org/wiki/%E5%8D%AB%E5%AE%AB%E5%A3%AB%E9%83%8E",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "「正义的伙伴」这一自我期许出自哪位Fate主角？",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "q-015",
+      "options": [
+        "怪盗基德",
+        "黑羽快斗之父",
+        "工藤新一",
+        "服部平次"
+      ],
+      "answer": "A",
+      "explanation": "怪盗基德被称为月下的魔术师，每次作案前都会发预告函。",
+      "source_page": "怪盗基德",
+      "source_keywords": [
+        "月下"
+      ],
+      "source_url": "https://zh.wikipedia.org/wiki/%E6%80%AA%E7%9B%97%E5%9F%BA%E5%BE%B7",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "「月下的魔术师」以预告函戏耍警方，他是？",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "q-016",
+      "options": [
+        "雷电将军",
+        "神里绫华",
+        "九条裟罗",
+        "枫原万叶"
+      ],
+      "answer": "A",
+      "explanation": "无想的一刀是雷电将军的名场面一击，稻妻剧情的震撼瞬间。",
+      "source_page": "雷电将军",
+      "source_keywords": [
+        "无想的一刀"
+      ],
+      "source_url": "https://zh.wikipedia.org/wiki/%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "「无想的一刀」的凌厉一击出自稻妻哪位角色？",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "q-017",
+      "options": [
+        "蕾姆",
+        "拉姆",
+        "艾米莉娅",
+        "碧翠丝"
+      ],
+      "answer": "A",
+      "explanation": "蕾姆在“从零开始”的对话中鼓励菜月昴；译名也常写作雷姆。",
+      "source_page": "蕾姆",
+      "source_keywords": [
+        "蕾姆"
+      ],
+      "source_url": "https://anibase.net/zh-hans/character/4kz0d/雷姆",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "「因为，昴君是蕾姆的英雄。」这句鼓励来自哪位《Re:从零开始》的角色？",
+      "version_note": "题面中文译法与原作字幕可能不同；含招式、称呼或角色线索"
+    },
+    {
+      "id": "q-018",
+      "options": [
+        "阿尔托莉雅·潘德拉贡",
+        "尼禄",
+        "莫德雷德",
+        "贞德"
+      ],
+      "answer": "A",
+      "explanation": "Fate/stay night 中Saber职阶的从者正是骑士王阿尔托莉雅。",
+      "source_page": "阿尔托莉雅·潘德拉贡",
+      "source_keywords": [
+        "Saber"
+      ],
+      "source_url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%94%E6%89%98%E8%8E%89%E9%9B%85%C2%B7%E6%BD%98%E5%BE%B7%E6%8B%89%E8%B4%A1",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "「Servant·Saber，应声而来。」应召而至的骑士王是？",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "q-019",
+      "options": [
+        "约尔·福杰",
+        "菲奥娜",
+        "西尔维亚",
+        "帕克"
+      ],
+      "answer": "A",
+      "explanation": "约尔夜间以『荆棘公主』身份从事暗杀工作。",
+      "source_page": "约尔·福杰",
+      "source_keywords": [
+        "荆棘公主"
+      ],
+      "source_url": "https://zh.wikipedia.org/wiki/%E9%97%B4%E8%B0%8D%E8%BF%87%E5%AE%B6%E5%AE%B6",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "「荆棘公主」这一杀手代号属于谁？",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "q-020",
+      "options": [
+        "雷电将军",
+        "八重神子",
+        "神里绫华",
+        "宵宫"
+      ],
+      "answer": "A",
+      "explanation": "这句语音对应雷电将军的元素爆发。",
+      "source_page": "雷电将军",
+      "source_keywords": [
+        "雷电将军"
+      ],
+      "source_url": "https://wiki.biligame.com/ys/雷电将军语音",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "「此刻，寂灭之时！」是哪位稻妻角色施放元素爆发时的语音？",
+      "version_note": "题面中文译法与原作字幕可能不同；含招式、称呼或角色线索"
+    },
+    {
+      "id": "q-021",
+      "options": [
+        "帕瓦",
+        "玛奇玛",
+        "早川秋",
+        "姬野"
+      ],
+      "answer": "A",
+      "explanation": "帕瓦是血之魔人，猫的名字是喵子；这是一道角色线索题。",
+      "source_page": "帕瓦",
+      "source_keywords": [
+        "帕瓦"
+      ],
+      "source_url": "https://zh.wikipedia.org/wiki/鏈鋸人角色列表",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "《电锯人》中，自称天才、身份是血之魔人、养着猫的角色是谁？",
+      "version_note": "题面中文译法与原作字幕可能不同；含招式、称呼或角色线索"
+    },
+    {
+      "id": "q-022",
+      "options": [
+        "拉姆",
+        "蕾姆",
+        "艾米莉娅",
+        "佩特拉"
+      ],
+      "answer": "A",
+      "explanation": "拉姆对男主角的称呼是巴鲁斯（斯巴鲁的谐音梗）。",
+      "source_page": "拉姆",
+      "source_keywords": [
+        "巴鲁斯"
+      ],
+      "source_url": "https://zh.wikipedia.org/wiki/%E6%8B%89%E5%A7%86",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "「巴鲁斯！」是哪位女仆对男主角的专属称呼？",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "q-023",
+      "options": [
+        "炼狱杏寿郎",
+        "富冈义勇",
+        "宇髄天元",
+        "悲鸣屿行冥"
+      ],
+      "answer": "A",
+      "explanation": "炼狱杏寿郎是鬼杀队炎柱，信念如烈火般炽热。",
+      "source_page": "炼狱杏寿郎",
+      "source_keywords": [
+        "炎柱"
+      ],
+      "source_url": "https://zh.wikipedia.org/wiki/%E9%AC%BC%E7%81%AD%E4%B9%8B%E5%88%83",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "鬼灭之刃中，使用『炎之呼吸』、被尊称为炎柱的是？",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "q-024",
+      "options": [
+        "坂田银时",
+        "志村新八",
+        "土方十四郎",
+        "桂小太郎"
+      ],
+      "answer": "A",
+      "explanation": "坂田银时经营万事屋；这里使用角色线索，不冒充逐字台词。",
+      "source_page": "坂田银时",
+      "source_keywords": [
+        "坂田银时"
+      ],
+      "source_url": "https://zh.wikipedia.org/wiki/坂田銀時",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "《银魂》里万事屋的老板、银发天然卷、爱吃甜食的武士是谁？",
+      "version_note": "题面中文译法与原作字幕可能不同；含招式、称呼或角色线索"
+    },
+    {
+      "id": "q-025",
+      "options": [
+        "派蒙",
+        "安柏",
+        "可莉",
+        "纳西妲"
+      ],
+      "answer": "A",
+      "explanation": "派蒙是陪伴旅行者的向导，“应急食品”是游戏对话里的玩笑称呼。",
+      "source_page": "派蒙",
+      "source_keywords": [
+        "派蒙"
+      ],
+      "source_url": "https://wiki.biligame.com/ys/派蒙",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "在《原神》序章中，被旅行者开玩笑称为「应急食品」的向导是谁？",
+      "version_note": "题面中文译法与原作字幕可能不同；含招式、称呼或角色线索"
+    },
+    {
+      "id": "q-026",
+      "options": [
+        "孙悟空",
+        "贝吉塔",
+        "比克",
+        "特兰克斯"
+      ],
+      "answer": "A",
+      "explanation": "孙悟空向龟仙人学习龟派气功；题面限定了作品和主角。",
+      "source_page": "孙悟空",
+      "source_keywords": [
+        "孙悟空"
+      ],
+      "source_url": "https://zh.wikipedia.org/wiki/龜波氣功",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "「龟派气功！」《七龙珠》中，看过龟仙人的示范就学会这一招的主角是谁？",
+      "version_note": "题面中文译法与原作字幕可能不同；含招式、称呼或角色线索"
+    },
+    {
+      "id": "q-027",
+      "options": [
+        "太宰治",
+        "中岛敦",
+        "国木田独步",
+        "江户川乱步"
+      ],
+      "answer": "A",
+      "explanation": "太宰治是武装侦探社成员，前黑暗界干部，智谋深不可测。",
+      "source_page": "太宰治",
+      "source_keywords": [
+        "武装侦探社"
+      ],
+      "source_url": "https://zh.wikipedia.org/wiki/%E5%A4%AA%E5%AE%B0%E6%B2%BB",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "文豪野犬中，总缠着绷带、来自武装侦探社的智谋担当是？",
+      "version_note": "长期有效"
+    },
+    {
+      "id": "q-028",
+      "options": [
+        "黑崎一护",
+        "朽木白哉",
+        "蓝染惣右介",
+        "日番谷冬狮郎"
+      ],
+      "answer": "A",
+      "explanation": "天锁斩月是一护的卍解；不混入无关招式名称。",
+      "source_page": "黑崎一护",
+      "source_keywords": [
+        "黑崎一护"
+      ],
+      "source_url": "https://zh.wikipedia.org/wiki/黑崎一護",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "「卍解，天锁斩月！」《死神》中使用天锁斩月的是谁？",
+      "version_note": "题面中文译法与原作字幕可能不同；含招式、称呼或角色线索"
+    },
+    {
+      "id": "q-029",
+      "options": [
+        "千反田爱瑠",
+        "伊原摩耶花",
+        "中野二乃",
+        "香风智乃"
+      ],
+      "answer": "A",
+      "explanation": "这句口头禅来自千反田爱瑠；译法可能随字幕版本略有差别。",
+      "source_page": "千反田爱瑠",
+      "source_keywords": [
+        "千反田爱瑠"
+      ],
+      "source_url": "https://nclfile.ncl.edu.tw/files/201906/5e81c29e-fdad-47d9-ae64-fa8fd49aa477.pdf",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "「我很好奇！」《冰菓》中经常说这句话、推动古典部调查的少女是谁？",
+      "version_note": "题面中文译法与原作字幕可能不同；含招式、称呼或角色线索"
+    },
+    {
+      "id": "q-030",
+      "options": [
+        "中野二乃",
+        "中野三玖",
+        "中野一花",
+        "中野四叶"
+      ],
+      "answer": "A",
+      "explanation": "中野二乃是五胞胎的次女，傲娇发言与好料理并存。",
+      "source_page": "中野二乃",
+      "source_keywords": [
+        "中野二乃"
+      ],
+      "source_url": "https://zh.wikipedia.org/wiki/%E4%BA%94%E7%AD%89%E5%88%86%E7%9A%84%E8%8A%B1%E5%AB%81",
+      "category": "台词",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "五等分的新娘中，以傲娇性格和『无路赛』闻名的次女是？",
+      "version_note": "长期有效"
+    }
+  ]
+}
