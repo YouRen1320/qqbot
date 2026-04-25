@@ -1,0 +1,1068 @@
+{
+  "bank_version": "2026.10-2",
+  "questions": [
+    {
+      "id": "gz-101",
+      "category": "character",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "自称「飞行冠军」的西风骑士团侦察骑士是？",
+      "options": [
+        "诺艾尔",
+        "安柏",
+        "优菈",
+        "菲谢尔"
+      ],
+      "answer": "B",
+      "explanation": "安柏是蒙德西风骑士团的侦察骑士，自封「飞行冠军」。",
+      "source_url": "https://wiki.biligame.com/ys/%E5%AE%89%E6%9F%8F",
+      "source_page": "安柏",
+      "source_keywords": [
+        "飞行冠军",
+        "侦察骑士"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-102",
+      "category": "character",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "被称作「火花骑士」、禁闭室常客的蒙德角色是？",
+      "options": [
+        "迪奥娜",
+        "可莉",
+        "辛焱",
+        "烟绯"
+      ],
+      "answer": "B",
+      "explanation": "可莉是西风骑士团「火花骑士」，经常因炸弹闯祸被关禁闭。",
+      "source_url": "https://wiki.biligame.com/ys/%E5%8F%AF%E8%8E%89",
+      "source_page": "可莉",
+      "source_keywords": [
+        "火花骑士",
+        "禁闭"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-103",
+      "category": "character",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "璃月七星中的「玉衡星」是哪位角色？",
+      "options": [
+        "凝光",
+        "刻晴",
+        "北斗",
+        "香菱"
+      ],
+      "answer": "B",
+      "explanation": "刻晴是璃月七星的玉衡星；凝光是天权星。",
+      "source_url": "https://wiki.biligame.com/ys/%E5%88%BB%E6%99%B4",
+      "source_page": "刻晴",
+      "source_keywords": [
+        "玉衡"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-104",
+      "category": "character",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "稻妻神里家被称为「白鹭公主」的大小姐是？",
+      "options": [
+        "神里绫华",
+        "九条裟罗",
+        "宵宫",
+        "早柚"
+      ],
+      "answer": "A",
+      "explanation": "神里绫华是社奉行神里家大小姐，雅号「白鹭公主」。",
+      "source_url": "https://wiki.biligame.com/ys/%E7%A5%9E%E9%87%8C%E7%BB%AB%E5%8D%8E",
+      "source_page": "神里绫华",
+      "source_keywords": [
+        "白鹭公主"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-105",
+      "category": "character",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "身兼鸣神大社宫司与「八重堂」总编的角色是？",
+      "options": [
+        "八重神子",
+        "九条裟罗",
+        "珊瑚宫心海",
+        "托马"
+      ],
+      "answer": "A",
+      "explanation": "八重神子是鸣神大社宫司，也是轻小说出版社八重堂的总编。",
+      "source_url": "https://wiki.biligame.com/ys/%E5%85%AB%E9%87%8D%E7%A5%9E%E5%AD%90",
+      "source_page": "八重神子",
+      "source_keywords": [
+        "宫司",
+        "八重堂"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-106",
+      "category": "character",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "璃月悬空建筑「群玉阁」的建造者是？",
+      "options": [
+        "北斗",
+        "凝光",
+        "甘雨",
+        "行秋"
+      ],
+      "answer": "B",
+      "explanation": "群玉阁是「天权星」凝光耗费重金修建的空中楼阁。",
+      "source_url": "https://wiki.biligame.com/ys/%E5%87%9D%E5%85%89",
+      "source_page": "凝光",
+      "source_keywords": [
+        "群玉阁"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-107",
+      "category": "character",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "受聘于「往生堂」、学识广博的客卿是哪位角色？",
+      "options": [
+        "钟离",
+        "重云",
+        "云堇",
+        "夜兰"
+      ],
+      "answer": "A",
+      "explanation": "钟离担任往生堂客卿，对璃月历史和礼仪颇有研究。",
+      "source_url": "https://wiki.biligame.com/ys/%E9%92%9F%E7%A6%BB",
+      "source_page": "钟离",
+      "source_keywords": [
+        "往生堂"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-108",
+      "category": "character",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "须弥的现任草神「小吉祥草王」是？",
+      "options": [
+        "纳西妲",
+        "提纳里",
+        "柯莱",
+        "珐露珊"
+      ],
+      "answer": "A",
+      "explanation": "纳西妲是须弥的现任草神，被称作「小吉祥草王」。",
+      "source_url": "https://wiki.biligame.com/ys/%E7%BA%B3%E8%A5%BF%E5%A6%B2",
+      "source_page": "纳西妲",
+      "source_keywords": [
+        "小吉祥草王"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-109",
+      "category": "character",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "枫丹的最高审判官是？",
+      "options": [
+        "那维莱特",
+        "莱欧斯利",
+        "林尼",
+        "克洛琳德"
+      ],
+      "answer": "A",
+      "explanation": "那维莱特担任枫丹的最高审判官，主持欧庇克莱歌剧院的审判。",
+      "source_url": "https://wiki.biligame.com/ys/%E9%82%A3%E7%BB%B4%E8%8E%B1%E7%89%B9",
+      "source_page": "那维莱特",
+      "source_keywords": [
+        "最高审判官"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-110",
+      "category": "character",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "西风骑士团的「骑兵队长」是？",
+      "options": [
+        "凯亚",
+        "迪卢克",
+        "法尔伽",
+        "班尼特"
+      ],
+      "answer": "A",
+      "explanation": "凯亚·阿尔贝里是西风骑士团骑兵队长。",
+      "source_url": "https://wiki.biligame.com/ys/%E5%87%AF%E4%BA%9A",
+      "source_page": "凯亚",
+      "source_keywords": [
+        "骑兵队长"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-111",
+      "category": "character",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "璃月武装船队「南十字」的首领是？",
+      "options": [
+        "北斗",
+        "凝光",
+        "烟绯",
+        "嘉明"
+      ],
+      "answer": "A",
+      "explanation": "北斗是武装船队「南十字」的首领，人称「无冕的龙王」。",
+      "source_url": "https://wiki.biligame.com/ys/%E5%8C%97%E6%96%97",
+      "source_page": "北斗",
+      "source_keywords": [
+        "南十字",
+        "无冕的龙王"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-112",
+      "category": "character",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "西风骑士团的代理团长是？",
+      "options": [
+        "琴",
+        "安柏",
+        "丽莎",
+        "凯亚"
+      ],
+      "answer": "A",
+      "explanation": "琴·古恩希尔德担任西风骑士团代理团长，人称「蒲公英骑士」。",
+      "source_url": "https://wiki.biligame.com/ys/%E7%90%B4",
+      "source_page": "琴",
+      "source_keywords": [
+        "代理团长"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-113",
+      "category": "character",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "海祇岛的「现人神巫女」是？",
+      "options": [
+        "珊瑚宫心海",
+        "八重神子",
+        "九条裟罗",
+        "神里绫人"
+      ],
+      "answer": "A",
+      "explanation": "珊瑚宫心海是海祇岛珊瑚宫的现人神巫女。",
+      "source_url": "https://wiki.biligame.com/ys/%E7%8F%8A%E7%91%9A%E5%AE%AB%E5%BF%83%E6%B5%B7",
+      "source_page": "珊瑚宫心海",
+      "source_keywords": [
+        "现人神巫女"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-114",
+      "category": "character",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "身为仙兽麒麟后裔、在璃月月海亭担任秘书的角色是？",
+      "options": [
+        "甘雨",
+        "刻晴",
+        "夜兰",
+        "白术"
+      ],
+      "answer": "A",
+      "explanation": "甘雨是人与麒麟的混血后裔，长期担任月海亭秘书。",
+      "source_url": "https://wiki.biligame.com/ys/%E7%94%98%E9%9B%A8",
+      "source_page": "甘雨",
+      "source_keywords": [
+        "麒麟"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-201",
+      "category": "map",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "提瓦特七国中与「岩」元素对应的国度是？",
+      "options": [
+        "蒙德",
+        "璃月",
+        "稻妻",
+        "须弥"
+      ],
+      "answer": "B",
+      "explanation": "璃月是岩之国，由岩神摩拉克斯（岩王帝君）守护。",
+      "source_url": "https://wiki.biligame.com/ys/%E7%92%83%E6%9C%88",
+      "source_page": "璃月",
+      "source_keywords": [
+        "岩"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-202",
+      "category": "map",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "提瓦特七国中与「风」元素对应、自由之城的国度是？",
+      "options": [
+        "蒙德",
+        "须弥",
+        "枫丹",
+        "纳塔"
+      ],
+      "answer": "A",
+      "explanation": "蒙德是风之国，信奉自由，由风神巴巴托斯守护。",
+      "source_url": "https://wiki.biligame.com/ys/%E8%92%99%E5%BE%B7",
+      "source_page": "蒙德",
+      "source_keywords": [
+        "风"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-203",
+      "category": "map",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "须弥学者所属的管理机构是？",
+      "options": [
+        "教令院",
+        "西风骑士团",
+        "天守阁",
+        "梅洛彼得堡"
+      ],
+      "answer": "A",
+      "explanation": "教令院是须弥的学术管理机构，下设六大学派。",
+      "source_url": "https://wiki.biligame.com/ys/%E6%95%99%E4%BB%A4%E9%99%A2",
+      "source_page": "教令院",
+      "source_keywords": [
+        "教令院",
+        "须弥"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-204",
+      "category": "map",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "稻妻城中雷电将军的居所是？",
+      "options": [
+        "天守阁",
+        "鸣神大社",
+        "神里屋敷",
+        "离岛"
+      ],
+      "answer": "A",
+      "explanation": "天守阁位于稻妻城中心，是雷电将军的居所。",
+      "source_url": "https://wiki.biligame.com/ys/%E7%A8%BB%E5%A6%BB",
+      "source_page": "稻妻",
+      "source_keywords": [
+        "天守阁"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-205",
+      "category": "map",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "枫丹用于审判与演出的标志性建筑是？",
+      "options": [
+        "欧庇克莱歌剧院",
+        "白淞镇",
+        "水仙十字院",
+        "蒸汽鸟报报社"
+      ],
+      "answer": "A",
+      "explanation": "欧庇克莱歌剧院既是枫丹的审判庭，也是歌剧演出的舞台。",
+      "source_url": "https://wiki.biligame.com/ys/%E6%AC%A7%E5%BA%87%E5%85%8B%E8%8E%B1%E6%AD%8C%E5%89%A7%E9%99%A2",
+      "source_page": "欧庇克莱歌剧院",
+      "source_keywords": [
+        "欧庇克莱"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-206",
+      "category": "map",
+      "difficulty": 3,
+      "spoiler": false,
+      "question": "稻妻海祇岛居民世代供奉的大御神是？",
+      "options": [
+        "奥罗巴斯",
+        "鸣神",
+        "摩拉克斯",
+        "巴巴托斯"
+      ],
+      "answer": "A",
+      "explanation": "海祇岛信奉的大御神是魔神奥罗巴斯（远吕羽氏）。",
+      "source_url": "https://wiki.biligame.com/ys/%E5%A5%A5%E7%BD%97%E5%B7%B4%E6%96%AF",
+      "source_page": "奥罗巴斯",
+      "source_keywords": [
+        "海祇岛",
+        "大御神"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-207",
+      "category": "map",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "旅行者与派蒙在提瓦特冒险的第一个国度是？",
+      "options": [
+        "璃月",
+        "蒙德",
+        "稻妻",
+        "枫丹"
+      ],
+      "answer": "B",
+      "explanation": "主线序章「捕风的异乡人」发生在蒙德，是旅行者冒险的起点。",
+      "source_url": "https://wiki.biligame.com/ys/%E8%92%99%E5%BE%B7",
+      "source_page": "蒙德",
+      "source_keywords": [
+        "蒙德"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-208",
+      "category": "map",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "位于蒙德与璃月之间、终年积雪的地区是？",
+      "options": [
+        "龙脊雪山",
+        "层岩巨渊",
+        "渊下宫",
+        "苍风高地"
+      ],
+      "answer": "A",
+      "explanation": "龙脊雪山位于蒙德与璃月交界，是常年冰封的雪山区。",
+      "source_url": "https://wiki.biligame.com/ys/%E8%92%99%E5%BE%B7",
+      "source_page": "蒙德",
+      "source_keywords": [
+        "龙脊雪山"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-209",
+      "category": "map",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "璃月境内被认为是仙人隐居之地的云雾缭绕地区是？",
+      "options": [
+        "绝云间",
+        "遁玉陵",
+        "灵矩关",
+        "奥藏山"
+      ],
+      "answer": "A",
+      "explanation": "绝云间是璃月仙人聚居的云海秘境区域。",
+      "source_url": "https://wiki.biligame.com/ys/%E7%92%83%E6%9C%88",
+      "source_page": "璃月",
+      "source_keywords": [
+        "绝云间"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-210",
+      "category": "map",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "迪卢克经营的、位于蒙德郊外的酒庄是？",
+      "options": [
+        "晨曦酒庄",
+        "天使的馈赠",
+        "猫尾酒馆",
+        "玫瑰酒馆"
+      ],
+      "answer": "A",
+      "explanation": "晨曦酒庄是迪卢克名下的产业，蒙德葡萄酒的主要产地。",
+      "source_url": "https://wiki.biligame.com/ys/%E8%BF%AA%E5%8D%A2%E5%85%8B",
+      "source_page": "迪卢克",
+      "source_keywords": [
+        "晨曦酒庄"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-211",
+      "category": "map",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "深境螺旋的入口位于哪个地区？",
+      "options": [
+        "马斯克礁",
+        "金苹果群岛",
+        "渊下宫",
+        "层岩巨渊"
+      ],
+      "answer": "A",
+      "explanation": "深境螺旋入口在马斯克礁，需要通过传送门前往。",
+      "source_url": "https://wiki.biligame.com/ys/%E6%B7%B1%E5%A2%83%E8%9E%BA%E6%97%8B",
+      "source_page": "深境螺旋",
+      "source_keywords": [
+        "马斯克礁"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-301",
+      "category": "world",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "在冒险中陪伴旅行者、自称「向导」的小小伙伴是？",
+      "options": [
+        "派蒙",
+        "温迪",
+        "纳西妲",
+        "可莉"
+      ],
+      "answer": "A",
+      "explanation": "派蒙是旅行者从湖中钓上来的神秘小家伙，自封向导。",
+      "source_url": "https://wiki.biligame.com/ys/%E6%B4%BE%E8%92%99",
+      "source_page": "派蒙",
+      "source_keywords": [
+        "向导"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-302",
+      "category": "world",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "「神之眼」对凡人的意义是？",
+      "options": [
+        "授予元素力的外置器官",
+        "通行各国的证件",
+        "储存摩拉的钱袋",
+        "记录冒险的日志"
+      ],
+      "answer": "A",
+      "explanation": "神之眼是神明授予凡人、可引导元素力的外置魔力器官。",
+      "source_url": "https://wiki.biligame.com/ys/%E7%A5%9E%E4%B9%8B%E7%9C%BC",
+      "source_page": "神之眼",
+      "source_keywords": [
+        "元素力"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-303",
+      "category": "world",
+      "difficulty": 3,
+      "spoiler": false,
+      "question": "愚人众执行官中代号「公子」的是？",
+      "options": [
+        "达达利亚",
+        "散兵",
+        "博士",
+        "女士"
+      ],
+      "answer": "A",
+      "explanation": "达达利亚是愚人众第十一席执行官，代号「公子」。",
+      "source_url": "https://wiki.biligame.com/ys/%E8%BE%BE%E8%BE%BE%E5%88%A9%E4%BA%9A",
+      "source_page": "达达利亚",
+      "source_keywords": [
+        "公子",
+        "执行官"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-304",
+      "category": "world",
+      "difficulty": 3,
+      "spoiler": false,
+      "question": "约五百年前被天理毁灭的地下国度是？",
+      "options": [
+        "坎瑞亚",
+        "白夜国",
+        "沙尔·芬德尼尔",
+        "旧蒙德"
+      ],
+      "answer": "A",
+      "explanation": "坎瑞亚是无神眷顾的地下国度，约五百年前被天理降下灾祸毁灭。",
+      "source_url": "https://wiki.biligame.com/ys/%E5%9D%8E%E7%91%9E%E4%BA%9A",
+      "source_page": "坎瑞亚",
+      "source_keywords": [
+        "坎瑞亚"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-305",
+      "category": "world",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "风神巴巴托斯在蒙德使用的化名是？",
+      "options": [
+        "温迪",
+        "温妮莎",
+        "莱艮芬德",
+        "法尔伽"
+      ],
+      "answer": "A",
+      "explanation": "风神巴巴托斯以吟游诗人「温迪」的身份活动在蒙德。",
+      "source_url": "https://wiki.biligame.com/ys/%E6%B8%A9%E8%BF%AA",
+      "source_page": "温迪",
+      "source_keywords": [
+        "巴巴托斯"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-306",
+      "category": "world",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "盘踞风龙废墟、被深渊之力侵蚀的东风之龙是？",
+      "options": [
+        "特瓦林",
+        "若陀龙王",
+        "奥赛尔",
+        "萍"
+      ],
+      "answer": "A",
+      "explanation": "特瓦林是四风守护中的东风之龙，即「风魔龙」。",
+      "source_url": "https://wiki.biligame.com/ys/%E8%A3%82%E7%A9%BA%E7%9A%84%E9%AD%94%E9%BE%99",
+      "source_page": "裂空的魔龙",
+      "source_keywords": [
+        "特瓦林",
+        "东风之龙"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-307",
+      "category": "world",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "愚人众执行官的席位编制是多少席？",
+      "options": [
+        "七席",
+        "九席",
+        "十一席",
+        "十三席"
+      ],
+      "answer": "C",
+      "explanation": "愚人众执行官的编制为十一席；席位编制不等于当前在职人数。",
+      "source_url": "https://wiki.biligame.com/ys/%E6%84%9A%E4%BA%BA%E4%BC%97",
+      "source_page": "愚人众",
+      "source_keywords": [
+        "十一"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-308",
+      "category": "world",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "由愚人众制造、可让普通人使用元素力的道具是？",
+      "options": [
+        "邪眼",
+        "神之眼",
+        "神之心",
+        "地灵龛钥匙"
+      ],
+      "answer": "A",
+      "explanation": "邪眼由愚人众制造发放，借用者需付出代价。",
+      "source_url": "https://wiki.biligame.com/ys/%E6%84%9A%E4%BA%BA%E4%BC%97",
+      "source_page": "愚人众",
+      "source_keywords": [
+        "邪眼"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-309",
+      "category": "world",
+      "difficulty": 3,
+      "spoiler": true,
+      "question": "常驻天守阁的「雷电将军」实际是以谁为原型的人偶？",
+      "options": [
+        "影",
+        "真",
+        "八重神子",
+        "九条孝行"
+      ],
+      "answer": "A",
+      "explanation": "雷电将军是雷神影以自己为原型打造的人偶，影本人隐于其中。",
+      "source_url": "https://wiki.biligame.com/ys/%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B",
+      "source_page": "雷电将军",
+      "source_keywords": [
+        "人偶"
+      ],
+      "version_note": "截至魔神任务第二章，长期有效"
+    },
+    {
+      "id": "gz-310",
+      "category": "world",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "蒙德的七天神像供奉的是哪位神明？",
+      "options": [
+        "巴巴托斯",
+        "摩拉克斯",
+        "巴尔泽布",
+        "布耶尔"
+      ],
+      "answer": "A",
+      "explanation": "蒙德的七天神像供奉风神巴巴托斯。",
+      "source_url": "https://wiki.biligame.com/ys/%E4%B8%83%E5%A4%A9%E7%A5%9E%E5%83%8F",
+      "source_page": "七天神像",
+      "source_keywords": [
+        "七天神像"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-401",
+      "category": "item",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "提瓦特大陆的通用货币是？",
+      "options": [
+        "摩拉",
+        "原石",
+        "洞天宝钱",
+        "无主的星辉"
+      ],
+      "answer": "A",
+      "explanation": "摩拉是提瓦特通行货币，以岩神摩拉克斯之名命名。",
+      "source_url": "https://wiki.biligame.com/ys/%E6%91%A9%E6%8B%89",
+      "source_page": "摩拉",
+      "source_keywords": [
+        "摩拉"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-402",
+      "category": "item",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "料理「甜甜花酿鸡」的主要食材组合是？",
+      "options": [
+        "甜甜花和禽肉",
+        "甜甜花和鱼肉",
+        "薄荷和禽肉",
+        "胡萝卜和禽肉"
+      ],
+      "answer": "A",
+      "explanation": "甜甜花酿鸡由甜甜花与禽肉烹制，是新手最常见的恢复料理之一。",
+      "source_url": "https://wiki.biligame.com/ys/%E7%94%9C%E7%94%9C%E8%8A%B1%E9%85%BF%E9%B8%A1",
+      "source_page": "甜甜花酿鸡",
+      "source_keywords": [
+        "禽肉"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-403",
+      "category": "item",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "在蒙德，旅行者常去哪家酒馆的牌桌玩「七圣召唤」？",
+      "options": [
+        "猫尾酒馆",
+        "天使的馈赠",
+        "晨曦酒庄",
+        "蒲公英酒馆"
+      ],
+      "answer": "A",
+      "explanation": "蒙德猫尾酒馆设有七圣召唤牌桌，由玛格丽特经营、酒馆猫「小王子」坐镇。",
+      "source_url": "https://wiki.biligame.com/ys/%E7%8C%AB%E5%B0%BE%E9%85%92%E9%A6%86",
+      "source_page": "猫尾酒馆",
+      "source_keywords": [
+        "七圣召唤",
+        "小王子"
+      ],
+      "version_note": "3.3 版本起长期有效"
+    },
+    {
+      "id": "gz-404",
+      "category": "item",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "进行限定角色「祈愿」需要消耗的票券是？",
+      "options": [
+        "纠缠之缘",
+        "相遇之缘",
+        "摩拉",
+        "原石"
+      ],
+      "answer": "A",
+      "explanation": "限定祈愿消耗纠缠之缘；常驻祈愿消耗相遇之缘。",
+      "source_url": "https://wiki.biligame.com/ys/%E7%BA%A0%E7%BC%A0%E4%B9%8B%E7%BC%98",
+      "source_page": "纠缠之缘",
+      "source_keywords": [
+        "纠缠之缘"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-405",
+      "category": "item",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "「尘歌壶」指的是游戏里的哪种玩法？",
+      "options": [
+        "家园系统",
+        "卡牌对战",
+        "钓鱼系统",
+        "讨伐悬赏"
+      ],
+      "answer": "A",
+      "explanation": "尘歌壶是提瓦特的家园系统，可自由布置洞天。",
+      "source_url": "https://wiki.biligame.com/ys/%E5%B0%98%E6%AD%8C%E5%A3%B6",
+      "source_page": "尘歌壶",
+      "source_keywords": [
+        "洞天"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-406",
+      "category": "item",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "使用一个「脆弱树脂」可以恢复多少原粹树脂？",
+      "options": [
+        "60",
+        "40",
+        "80",
+        "120"
+      ],
+      "answer": "A",
+      "explanation": "脆弱树脂可恢复 60 点原粹树脂。",
+      "source_url": "https://wiki.biligame.com/ys/%E8%84%86%E5%BC%B1%E6%A0%91%E8%84%82",
+      "source_page": "脆弱树脂",
+      "source_keywords": [
+        "60"
+      ],
+      "version_note": "长期有效（原粹树脂单次恢复量未调整过）"
+    },
+    {
+      "id": "gz-407",
+      "category": "item",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "角色突破素材「哀叙冰玉」对应哪种元素？",
+      "options": [
+        "冰",
+        "水",
+        "风",
+        "岩"
+      ],
+      "answer": "A",
+      "explanation": "哀叙冰玉是冰元素角色的突破素材。",
+      "source_url": "https://wiki.biligame.com/ys/%E5%93%80%E5%8F%99%E5%86%B0%E7%8E%89",
+      "source_page": "哀叙冰玉",
+      "source_keywords": [
+        "冰"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-408",
+      "category": "item",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "四件套能通过扩散降低敌人对应元素抗性、俗称「风套」的圣遗物套装是？",
+      "options": [
+        "翠绿之影",
+        "悠古的磐岩",
+        "昔日宗室之仪",
+        "如雷的盛怒"
+      ],
+      "answer": "A",
+      "explanation": "翠绿之影四件套通过扩散降低敌人的对应元素抗性，俗称风套。",
+      "source_url": "https://wiki.biligame.com/ys/%E7%BF%A0%E7%BB%BF%E4%B9%8B%E5%BD%B1",
+      "source_page": "翠绿之影",
+      "source_keywords": [
+        "翠绿之影",
+        "扩散",
+        "对应元素抗性"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-501",
+      "category": "quest",
+      "difficulty": 1,
+      "spoiler": false,
+      "question": "序章中，旅行者在蒙德结识的第一位七神化身是？",
+      "options": [
+        "温迪",
+        "钟离",
+        "影",
+        "布耶尔"
+      ],
+      "answer": "A",
+      "explanation": "序章「捕风的异乡人」里，旅行者最早结识的神明化身就是吟游诗人温迪。",
+      "source_url": "https://wiki.biligame.com/ys/%E6%B8%A9%E8%BF%AA",
+      "source_page": "温迪",
+      "source_keywords": [
+        "巴巴托斯"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-502",
+      "category": "quest",
+      "difficulty": 2,
+      "spoiler": true,
+      "question": "璃月篇中，以「往生堂客卿」身份陪伴旅行者调查帝君之死的角色是？",
+      "options": [
+        "钟离",
+        "达达利亚",
+        "夜兰",
+        "行秋"
+      ],
+      "answer": "A",
+      "explanation": "钟离以往生堂客卿身份同行，也是摩拉克斯行走尘世的化身。",
+      "source_url": "https://wiki.biligame.com/ys/%E9%92%9F%E7%A6%BB",
+      "source_page": "钟离",
+      "source_keywords": [
+        "往生堂",
+        "岩王帝君"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-503",
+      "category": "quest",
+      "difficulty": 2,
+      "spoiler": true,
+      "question": "稻妻篇结尾，在决斗后认可旅行者并废除「眼狩令」的是？",
+      "options": [
+        "雷电将军",
+        "八重神子",
+        "九条裟罗",
+        "神里绫人"
+      ],
+      "answer": "A",
+      "explanation": "魔神任务第二章终幕，雷电将军与旅行者决斗后废除眼狩令。",
+      "source_url": "https://wiki.biligame.com/ys/%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B",
+      "source_page": "雷电将军",
+      "source_keywords": [
+        "眼狩令",
+        "人偶"
+      ],
+      "version_note": "截至魔神任务第二章，长期有效"
+    },
+    {
+      "id": "gz-504",
+      "category": "quest",
+      "difficulty": 2,
+      "spoiler": true,
+      "question": "须弥篇中，纳西妲被教令院贤者软禁五百年的场所是？",
+      "options": [
+        "净善宫",
+        "教令院主楼",
+        "禅那园",
+        "阿如村"
+      ],
+      "answer": "A",
+      "explanation": "纳西妲自诞生起就被贤者囚禁在净善宫，直到须弥魔神任务中获释。",
+      "source_url": "https://wiki.biligame.com/ys/%E7%BA%B3%E8%A5%BF%E5%A6%B2",
+      "source_page": "纳西妲",
+      "source_keywords": [
+        "净善宫"
+      ],
+      "version_note": "截至魔神任务第三章，长期有效"
+    },
+    {
+      "id": "gz-505",
+      "category": "quest",
+      "difficulty": 3,
+      "spoiler": true,
+      "question": "枫丹篇结尾揭示，扮演水神五百年的芙宁娜真实身份是？",
+      "options": [
+        "人类",
+        "水之魔神",
+        "龙裔",
+        "愚人众卧底"
+      ],
+      "answer": "A",
+      "explanation": "芙宁娜是芙卡洛斯分离出的人性，本质上是普通人类。",
+      "source_url": "https://wiki.biligame.com/ys/%E8%8A%99%E5%AE%81%E5%A8%9C",
+      "source_page": "芙宁娜",
+      "source_keywords": [
+        "人类"
+      ],
+      "version_note": "截至魔神任务第四章，长期有效"
+    },
+    {
+      "id": "gz-506",
+      "category": "quest",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "序章中温迪想要取回的圣物「天空之琴」存放在蒙德的哪里？",
+      "options": [
+        "西风大教堂",
+        "晨曦酒庄",
+        "猫尾酒馆",
+        "骑士团训练场"
+      ],
+      "answer": "A",
+      "explanation": "天空之琴（圣物・天空之琴）保存在蒙德西风大教堂的地下室。",
+      "source_url": "https://wiki.biligame.com/ys/%E5%A4%A9%E7%A9%BA%E4%B9%8B%E7%90%B4",
+      "source_page": "天空之琴",
+      "source_keywords": [
+        "天空之琴"
+      ],
+      "version_note": "长期有效"
+    },
+    {
+      "id": "gz-507",
+      "category": "quest",
+      "difficulty": 2,
+      "spoiler": false,
+      "question": "璃月「海灯节」每年固定迎请的仙人主题活动中，放飞的灯笼名为？",
+      "options": [
+        "霄灯",
+        "孔明灯",
+        "流明灯",
+        "璃灯"
+      ],
+      "answer": "A",
+      "explanation": "海灯节上人们放飞霄灯纪念守护璃月的仙众与英魂。",
+      "source_url": "https://wiki.biligame.com/ys/%E6%B5%B7%E7%81%AF%E8%8A%82",
+      "source_page": "海灯节",
+      "source_keywords": [
+        "霄灯"
+      ],
+      "version_note": "长期有效"
+    }
+  ]
+}
