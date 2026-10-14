@@ -1,0 +1,53 @@
+services:
+  bot:
+    build:
+      context: .
+      args:
+        PYTHON_IMAGE: ${PYTHON_IMAGE:-python:3.11-slim-bookworm}
+    networks:
+      default:
+        aliases: [nonebot]
+    restart: unless-stopped
+    init: true
+    user: "${BOT_UID:-10001}:${BOT_GID:-10001}"
+    env_file:
+      - .env
+    environment:
+      HOST: "${HOST:-0.0.0.0}"
+      PORT: "${PORT:-8080}"
+    ports:
+      - "${QQBOT_BIND_HOST:-127.0.0.1}:${QQBOT_BIND_PORT:-8080}:${PORT:-8080}"
+    volumes:
+      - ./data:/app/data
+      - ./profiles:/app/profiles:ro
+    tmpfs:
+      - /tmp:size=256m,mode=1777
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    mem_limit: 512m
+    memswap_limit: 768m
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  napcat:
+    image: ${NAPCAT_IMAGE:-mlikiowa/napcat-docker:latest}
+    restart: unless-stopped
+    environment:
+      TZ: ${TZ:-Asia/Shanghai}
+    volumes:
+      - ./napcat/config:/app/napcat/config
+      - ./napcat/QQ:/app/.config/QQ
+    ports:
+      - "127.0.0.1:6099:6099"
+
+  douyin-api:
+    profiles: ["video"]
+    image: ${DOUYIN_IMAGE:-evil0ctal/douyin_tiktok_download_api:latest}
+    restart: unless-stopped
+    mem_limit: 300m
