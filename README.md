@@ -12,6 +12,12 @@
 | [群活动与游戏](docs/community-features.md) | 投票、报名、角色问答 | `FEATURE_COMMUNITY` 和对应子开关 |
 | [群资料问答](docs/knowledge-agent.md)与[记忆](docs/memory.md) | 检索已审核资料、延续话题 | 按文档分别配置 |
 
+## 主模型迟迟不回复，备用模型还能接手吗？
+
+[模型客户端](src/qqbot_app/plugin/ai_client.py)给一次对话设定总时限后，会按剩余模型数分配等待时间。例如总预算为 18 秒、两个模型都可用时，主模型约有 10 秒。主模型用满这段时间，备用模型还剩约 8 秒。续写也沿用原来的截止时间，用户取消则直接结束请求。
+
+在仓库根目录按下方开发说明安装依赖后，运行 `uv run pytest -q tests/test_ai_client_deadlines.py`。[这组测试](tests/test_ai_client_deadlines.py)用模拟响应覆盖慢主模型、全部超时和调用方取消，无需连接 QQ。更多消息处理细节见[架构说明](docs/architecture.md)。
+
 ## 安全默认值
 
 以下功能默认全部关闭：
